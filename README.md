@@ -28,11 +28,11 @@ The barKoder Barcode Scanner SDK is designed to transform smartphones and tablet
 
 
 ## Documentation
-You can find full documentation about the barKoder Barcode Reader SDK here: https://docs.barkoder.com/en/capacitor-installation
+You can find full documentation about the barKoder Barcode Reader SDK here: https://barkoder.com/docs/v1/capacitor/capacitor-installation
 
 ## Trial License
 
-If you run the barKoder Barcode Scanner SDK without a valid trial or production license, all results upon successful barcode scans will be partially masked by asterisks (*). You can get a trial license simply by [registering on the barKoder Portal](https://barkoder.com/register) and utilizing the self-service for [Evaluation License Generation](https://barkoder.com/spr/new)! Each trial license will be good for an initial duration of 30 days and can be deployed to up to 25 devices. For any custom requirements, contact our sales team via sales@barkoder.com
+If you run the barKoder Barcode Scanner SDK without a valid trial or production license, all results upon successful barcode scans will be partially masked by asterisks (*). You can get a trial license simply by [registering on the barKoder Portal](https://barkoder.com/register) and utilizing the self-service for [Evaluation License Generation](https://barkoder.com/trial)! Each trial license will be good for an initial duration of 30 days and can be deployed to up to 25 devices. For any custom requirements, contact our sales team via sales@barkoder.com
 
 **Note:** Trial licenses are for development or staging environments only. Do not publish a trial license with your app to public stores.
 
@@ -130,7 +130,7 @@ In your vue component file:
     <div id="container">
         <div class="app_title" :style="{backgroundPosition: isScanning || scannedResult?.thumbnailImage  ? 'top' :   'bottom' }">
             <div class="title_settings_container">
-              <img v-if="isScanning && !scannedResult?.thumbnailImage" @click="stopScanning" alt="touch icon" src="../  assets/close.svg">
+              <img v-if="isScanning && !scannedResult?.thumbnailImage" @click="stopScanning" alt="touch icon" src="../assets/close.svg">
               <h2 style="width: 100%;">Capacitor + Vue</h2>
               <img alt="settings icon" src="../assets/Settings.svg" @click="handleSettingsClick"> 
             </div>
@@ -1406,3 +1406,7 @@ isVINRestrictionsEnabled() => Promise<any>
 **Returns:** <code>Promise&lt;any&gt;</code>
 
 --------------------
+
+## License
+
+This sample's code is under the MIT license (see `LICENSE`). The barKoder SDK it uses is licensed by barKoder Ltd. under its own terms.
